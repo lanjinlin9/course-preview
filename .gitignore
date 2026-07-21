@@ -1,0 +1,6 @@
+# 日志文件
+gude-*.log
+
+# 操作系统
+Thumbs.db
+.DS_Store
